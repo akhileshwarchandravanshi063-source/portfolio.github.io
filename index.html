@@ -26,7 +26,7 @@
         <li><a href="#skills">Skills</a></li>
         <li><a href="#journey">Journey</a></li>
       </ul>
-      <a href="#contact" class="btn btn-dark btn-sm liquid magnetic"><span>Let's talk</span></a>
+      <a href="#contact" class="btn btn-dark btn-sm liquid"><span>Let's talk</span></a>
       <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
     </nav>
     <div class="mobile-menu glass" hidden>
@@ -37,9 +37,7 @@
   <main id="top">
     <!-- HERO -->
     <section class="hero">
-      <div class="liquid-bg" aria-hidden="true">
-        <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
-      </div>
+      <canvas id="dots" aria-hidden="true"></canvas>
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="pill glass reveal"><span class="dot"></span> Open to SDE roles &amp; internships</p>
@@ -50,8 +48,8 @@
           </h1>
           <p class="lead reveal">I'm <strong>Akhileshwar Chandravanshi</strong>, a full-stack developer and ECE undergraduate at <strong>IIT (ISM) Dhanbad</strong>. I build collaborative, low-latency apps with React, Node.js and WebSockets.</p>
           <div class="cta reveal">
-            <a href="#projects" class="btn btn-dark liquid magnetic"><span>View my work <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-            <a href="mailto:akhileshwarchandravanshi063@gmail.com" class="btn btn-ghost liquid magnetic"><span>Get in touch</span></a>
+            <a href="#projects" class="btn btn-dark liquid"><span>View my work <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+            <a href="mailto:akhileshwarchandravanshi063@gmail.com" class="btn btn-ghost liquid"><span>Get in touch</span></a>
           </div>
           <ul class="socials reveal" aria-label="Profiles">
             <li><a href="https://github.com/akhileshwarchandravanshi063-source" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a></li>
@@ -61,15 +59,11 @@
           </ul>
         </div>
 
-        <div class="hero-visual reveal">
-          <div class="portrait tilt">
-            <img src="assets/portrait.svg" alt="Portrait of Akhileshwar rendered in binary digits" width="410" height="396" />
-            <div class="float-card glass fc1"><b>300+</b><span>DSA problems</span></div>
-            <div class="float-card glass fc2"><b>&lt;100ms</b><span>real-time sync</span></div>
-          </div>
+        <div class="hero-visual">
+          <div class="face-stage" id="faceStage" role="img" aria-label="Portrait of Akhileshwar drawn in green dots"></div>
         </div>
       </div>
-      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"></a>
     </section>
 
     <!-- MARQUEE -->
@@ -114,7 +108,7 @@
         </div>
 
         <div class="projects">
-          <article class="project featured reveal tilt">
+          <article class="project featured reveal">
             <div class="p-visual v-sketch" aria-hidden="true">
               <svg viewBox="0 0 400 220" class="sketch-svg">
                 <path class="stroke s1" d="M40 160 C 90 60, 150 60, 190 130 S 290 190, 350 70"/>
@@ -133,7 +127,7 @@
             </div>
           </article>
 
-          <article class="project reveal tilt">
+          <article class="project reveal">
             <div class="p-visual v-brain" aria-hidden="true">
               <svg viewBox="0 0 400 220">
                 <g class="edges"><path d="M200 110 L90 60 M200 110 L310 55 M200 110 L80 170 M200 110 L320 165 M200 110 L200 30 M90 60 L200 30 M310 55 L320 165"/></g>
@@ -151,7 +145,7 @@
             </div>
           </article>
 
-          <article class="project reveal tilt">
+          <article class="project reveal">
             <div class="p-visual v-chat" aria-hidden="true">
               <div class="bubbles">
                 <span class="bubble l">hey, is the build green? 👀</span>
@@ -168,7 +162,7 @@
             </div>
           </article>
 
-          <article class="project reveal tilt">
+          <article class="project reveal">
             <div class="p-visual v-3d" aria-hidden="true">
               <div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div>
             </div>
@@ -236,14 +230,13 @@
 
     <!-- CONTACT -->
     <section id="contact" class="section contact">
-      <div class="liquid-bg soft" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span></div>
       <div class="container contact-inner">
         <p class="eyebrow reveal">Contact</p>
         <h2 class="big reveal">Let's build something<br/>people love to use.</h2>
         <p class="muted reveal">I'm looking for software engineering roles and internships. My inbox is always open.</p>
         <div class="cta center reveal">
-          <a href="mailto:akhileshwarchandravanshi063@gmail.com" class="btn btn-dark btn-lg liquid magnetic"><span>akhileshwarchandravanshi063@gmail.com</span></a>
-          <button class="btn btn-ghost btn-lg liquid magnetic copy-email" data-email="akhileshwarchandravanshi063@gmail.com"><span>Copy email</span></button>
+          <a href="mailto:akhileshwarchandravanshi063@gmail.com" class="btn btn-dark btn-lg liquid"><span>akhileshwarchandravanshi063@gmail.com</span></a>
+          <button class="btn btn-ghost btn-lg liquid copy-email" data-email="akhileshwarchandravanshi063@gmail.com"><span>Copy email</span></button>
         </div>
       </div>
     </section>
@@ -258,6 +251,7 @@
   </footer>
 
   <div class="toast glass" role="status" aria-live="polite"></div>
+  <script src="assets/face-points.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
