@@ -37,7 +37,6 @@
   <main id="top">
     <!-- HERO -->
     <section class="hero">
-      <canvas id="dots" aria-hidden="true"></canvas>
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="pill glass reveal"><span class="dot"></span> Open to SDE roles &amp; internships</p>
@@ -60,10 +59,10 @@
         </div>
 
         <div class="hero-visual">
-          <div class="face-stage" id="faceStage" role="img" aria-label="Portrait of Akhileshwar drawn in green dots"></div>
+          <div class="dev3d" id="dev3d" role="img" aria-label="3D illustration of a developer coding at a desk. Hover to spin."><span class="spin-hint">Hover to spin ↻</span></div>
         </div>
       </div>
-      <a href="#about" class="scroll-hint" aria-label="Scroll down"></a>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><svg viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6"/></svg></a>
     </section>
 
     <!-- MARQUEE -->
@@ -251,7 +250,8 @@
   </footer>
 
   <div class="toast glass" role="status" aria-live="polite"></div>
-  <script src="assets/face-points.js"></script>
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"}}</script>
+  <script type="module" src="dev3d.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
